@@ -28,7 +28,8 @@ own plan, progress, concepts and review queue.
 
 - Showing the book itself. Reading happens in the user's own e-reader.
 - An in-app chat, or any server-side LLM calls.
-- PDF ingest (EPUB only for now), multiple users, authentication, or cloud hosting.
+- PDF ingest (EPUB only for now), multiple users, authentication, or public hosting. A private VM reachable
+  only over your own tailnet is supported ([07 Deployment](07-deployment.md#private-vm-over-a-tailnet)).
 
 ## Architecture
 
